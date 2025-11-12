@@ -79,7 +79,16 @@
 <body>
 
   <h2>Perhitungan Nilai Akhir Kuliah</h2>
+
   <div class="container">
+
+  
+  <div class="identitas">
+    <p><strong>Nama:</strong> Intan Sri Dayanti</p> <hr>
+    <p><strong>NIM:</strong> 202404007</p> <hr>
+    <p><strong>Program Studi:</strong> Teknologi Rekayasa Perangkat Lunak</p> <hr>
+  </div><br><br>
+ 
     <form method="post">
       <?php
       $mahasiswa = [
